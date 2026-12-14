@@ -1,43 +1,44 @@
-# 🌌 FTB ProjectEX Reborn
+# 🌌 FTB-ProjectEX-Rework
 
-### The legacy returns. A new generation begins.
+### The Legacy Returns. A New Era Begins.
 
-**FTB ProjectEX Reborn** is a community-driven project dedicated to bringing back the experience of the original FTB ProjectEX, recreating its mechanics, expanding its possibilities, and taking the mod to a new generation of Minecraft.
+**FTB-ProjectEX-Rework** is a community-driven project inspired by the original FTB ProjectEX, bringing its iconic mechanics, EMC systems, machines, and gameplay experience to newer generations of Minecraft.
 
-🚀 **This project is built for the community, and the community is welcome to be part of it!**
+Our mission is to preserve the original experience while rebuilding, improving, and expanding the mod with new features, optimizations, and possibilities.
 
-## 🔓 Open Development – Community Edition
+## 🔓 Open Development – Community Collaboration
 
 We believe that great projects grow through collaboration.
 
-That's why we are making the mod's uncompressed project files available to the public!
+That's why we are making the complete, uncompressed project files publicly available for everyone interested in exploring, modifying, and improving the mod.
 
-You are welcome to:
+**Everyone is welcome to:**
 
 - 🔧 Explore and modify the source code.
-- ⚙️ Create your own custom versions and improvements.
-- 💡 Experiment with new mechanics and features.
-- 🛠️ Help identify bugs and suggest improvements.
-- 🤝 Contribute to the evolution of ProjectEX Reborn.
-
-Whether you're a developer, modder, or simply a fan of ProjectEX, there's room for you here.
+- ⚙️ Create custom versions and modifications.
+- 💡 Develop new features and mechanics.
+- 🚀 Improve performance and optimization.
+- 🛠️ Experiment with new ideas.
+- 🤝 Share suggestions and contribute to development.
 
 ## 🎯 Our Vision
 
-Our goal is to recreate the original ProjectEX experience while introducing improvements, optimizations, new possibilities, and a better overall experience.
+- Recreate and preserve the original ProjectEX experience.
+- Bring the mod to modern Minecraft versions.
+- Improve performance, stability, and compatibility.
+- Introduce new features while respecting the original concept.
+- Encourage community participation and development.
 
-We want to build something that the Minecraft modding community can enjoy, explore, and help evolve.
+## ❤️ Be Part of the Project
 
-## ❤️ Join the Project
+Whether you're a developer, modder, or Minecraft enthusiast, you're welcome!
 
-Have an idea? Found a bug? Want to improve something?
+Explore the source code, experiment with the project, share your ideas, and help make FTB-ProjectEX-Rework even better.
 
-Feel free to participate, explore the project, and share your suggestions.
-
-**This is more than a recreation. It's a community-driven revival.**
-
-⭐ If you like the project, consider giving this repository a Star. Every bit of support helps the project reach more people!
+⭐ If you enjoy the project, consider giving this repository a Star and sharing it with the community!
 
 ---
 
-**FTB ProjectEX Reborn — Rebuilding the legacy, together.**
+**FTB-ProjectEX-Rework**
+
+*Reworking the legacy. Expanding the possibilities. Together.*
